@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(code C:\\\\Users\\\\JeanRodrigues\\\\Documents\\\\Claude\\\\Projects\\\\ProductOpsOrchestrator *)",
+      "Bash(node -e \"require\\('@anthropic-ai/sdk'\\)\")",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node run.js)",
+      "Bash(mkdir scripts *)",
+      "Bash(mv main.js scripts/)",
+      "Bash(mv run.js scripts/)"
+    ]
+  }
+}
